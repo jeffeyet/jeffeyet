@@ -8,11 +8,11 @@ My research starts with a question: when AI makes answers abundant, where does t
 
 ## Current projects
 
-| Project | Focus |
-| --- | --- |
-| **[The Inversion](https://github.com/jeffeyet/the-inversion-showcase)** | Research and writing on AI, economics, human judgment and organizational design. |
-| **[247boss](https://github.com/jeffeyet/247boss-showcase)** | A personal AI agent exploring research automation, knowledge management, workflow orchestration and human oversight. |
-| **[Berkeley Bootcamp](https://github.com/jeffeyet/berkeley-bootcamp-showcase)** | Applied AI education for executives and students, including AI leadership and project-based learning. |
+| Project | Focus | Demonstration |
+| --- | --- | --- |
+| **[The Inversion](https://github.com/jeffeyet/the-inversion-showcase)** | Research and writing on AI, economics, human judgment and organizational design. | [Competing research perspectives](https://github.com/jeffeyet/the-inversion-showcase/tree/main/demo) |
+| **[247boss](https://github.com/jeffeyet/247boss-showcase)** | A personal AI agent exploring research automation, knowledge management, workflow orchestration and human oversight. | [Reliable personal briefing](https://github.com/jeffeyet/247boss-showcase/tree/main/demo) |
+| **[Berkeley Bootcamp](https://github.com/jeffeyet/berkeley-bootcamp-showcase)** | Applied AI education for executives and students, including AI leadership and project-based learning. | [Live website case study](https://github.com/jeffeyet/berkeley-bootcamp-showcase/tree/main/case-study) |
 
 ## Building a portfolio for Forward Deployed Engineering
 
