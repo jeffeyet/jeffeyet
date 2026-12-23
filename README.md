@@ -8,17 +8,17 @@ My research starts with a question: when AI makes answers abundant, where does t
 
 ## Current projects
 
-| Project | Focus | Demonstration |
+| Project | Focus | Project history |
 | --- | --- | --- |
-| **[The Inversion](https://github.com/jeffeyet/the-inversion-showcase)** | Research and writing on AI, economics, human judgment and organizational design. | [Competing research perspectives](https://github.com/jeffeyet/the-inversion-showcase/tree/main/demo) |
-| **[247boss](https://github.com/jeffeyet/247boss-showcase)** | A personal AI agent exploring research automation, knowledge management, workflow orchestration and human oversight. | [Reliable personal briefing](https://github.com/jeffeyet/247boss-showcase/tree/main/demo) |
-| **[Berkeley Bootcamp](https://github.com/jeffeyet/berkeley-bootcamp-showcase)** | Applied AI education for executives and students, including AI leadership and project-based learning. | [Live website case study](https://github.com/jeffeyet/berkeley-bootcamp-showcase/tree/main/case-study) |
+| **[The Inversion](https://github.com/jeffeyet/the-inversion-showcase)** | Research and writing on AI, economics, human judgment and organizational design. | [Working PRD to dashboard](https://github.com/jeffeyet/the-inversion-showcase/tree/main/case-study) |
+| **[247boss](https://github.com/jeffeyet/247boss-showcase)** | A personal AI agent exploring research automation, knowledge management, workflow orchestration and human oversight. | [Manual ingestion to automated research library](https://github.com/jeffeyet/247boss-showcase/tree/main/case-study) |
+| **[Berkeley Bootcamp](https://github.com/jeffeyet/berkeley-bootcamp-showcase)** | Applied AI education for executives and students, including AI leadership and project-based learning. | [Combining executive and student programs](https://github.com/jeffeyet/berkeley-bootcamp-showcase/tree/main/case-study) |
 
 ## Building a portfolio for Forward Deployed Engineering
 
 I encourage students to use GitHub as evidence of what they can do. A strong project explains the user or business problem, shows a working demonstration, documents technical decisions, reports evaluation results and acknowledges limitations and collaborators.
 
-My public project case studies document that approach, including what has been built, what has been tested and what remains to be demonstrated. Private operational code, confidential data and credentials remain separate from the public portfolio.
+My public case studies are drawn from existing requirements, implementation history and recorded evidence. They distinguish proposed requirements from implemented behavior and reported results from independently verified outcomes. Private operational code, confidential data and credentials remain separate from the public portfolio.
 
 ## Connect
 
